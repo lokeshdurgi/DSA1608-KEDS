@@ -1,0 +1,16 @@
+interest = input("Enter your interest: ").lower()
+
+if interest == "python":
+    print("Recommended Course: Python Programming")
+
+elif interest == "ai":
+    print("Recommended Course: Artificial Intelligence")
+
+elif interest == "web development":
+    print("Recommended Course: Full Stack Web Development")
+
+elif interest == "data science":
+    print("Recommended Course: Data Science")
+
+else:
+    print("No course found")
