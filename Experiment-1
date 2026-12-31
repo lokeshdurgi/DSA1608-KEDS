@@ -1,0 +1,10 @@
+student = {
+    "name": "Lokesh",
+    "age": 21,
+    "department": "CSE AI",
+    "skills": ["Python", "HTML", "CSS"]
+}
+
+print(student["name"])
+print(student["department"])
+print(student["skills"])
